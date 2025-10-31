@@ -1,2 +1,3 @@
-# my-first-repo
-"This is my first GitHub repository."
+My name is Suharsha Edirisingha.
+I'm an undergraduate student at Gampaha Wickramarachchi University.
+I am studying Health Information and Communication Technology.
